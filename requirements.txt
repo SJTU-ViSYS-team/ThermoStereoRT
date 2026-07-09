@@ -1,0 +1,18 @@
+# Note: install a CUDA-enabled PyTorch that matches your CUDA version.
+torch
+torchvision
+
+numpy
+opencv-python
+Pillow
+matplotlib
+tqdm
+tensorboard
+ptflops
+path
+scipy
+imageio
+scikit-image
+timm
+opt-einsum
+spatial-correlation-sampler

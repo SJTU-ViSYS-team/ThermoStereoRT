@@ -1,0 +1,1 @@
+train_binocular.py --num_steps 250000 --batch_size 4 --validation_frequency 3000 --recordVisual_fre 1000 --model_name ThermoStereo --lr 0.001 --image_size 256 640 --train_datasets MS2 --val_datasets MS2 --restore_ckpt /path/to/ms2_pseudo_checkpoint.pth --resume

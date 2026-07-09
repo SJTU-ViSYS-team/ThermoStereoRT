@@ -1,0 +1,25 @@
+name: thermostereo
+channels:
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  # CUDA 11 baseline
+  - pytorch=1.11
+  - torchvision=0.13
+  - cudatoolkit=11.3
+  - numpy
+  - matplotlib
+  - tensorboard
+  - scipy
+  - opencv
+  - tqdm
+  - opt_einsum
+  - imageio
+  - scikit-image
+  - pip:
+      - timm
+      - ptflops
+      - path
+      - spatial-correlation-sampler

@@ -1,0 +1,36 @@
+{
+    "name": "naive",
+    "distributed": true,
+    "restore_ckpt": "/path/to/sceneflow_checkpoint.pth",
+    "resume": true,
+    "mixed_precision": false,
+    "checkpoint_dir": "checkpoints/20240729_235932_MS2_20240729_185832_sceneflow_20240728_231655_sceneflow_sceneflow",
+    "dataset_root": "dataset",
+    "model_name": "IGEVStereo",
+    "batch_size": 4,
+    "train_datasets": [
+        "MS2"
+    ],
+    "val_datasets": "MS2",
+    "lr": 0.001,
+    "num_steps": 250000,
+    "image_size": [
+        256,
+        640
+    ],
+    "num_workers": 8,
+    "wdecay": 1e-05,
+    "validation_frequency": 3000,
+    "recordVisual_fre": 1000,
+    "n_downsample": 3,
+    "occlusion_aug_prob": false,
+    "img_gamma": null,
+    "saturation_range": null,
+    "do_flip": false,
+    "spatial_scale": [
+        0,
+        0
+    ],
+    "noyjitter": false,
+    "local_rank": 0
+}

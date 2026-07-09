@@ -1,0 +1,37 @@
+{
+    "name": "naive",
+    "distributed": true,
+    "restore_ckpt": "/path/to/ms2_pseudo_checkpoint.pth",
+    "resume": true,
+    "mixed_precision": false,
+    "checkpoint_dir": "checkpoints/20240830_092125_MS2_20240830_001932_MS2_20240829_191644_sceneflow",
+    "dataset_root": "dataset",
+    "model_name": "ThermoStereo",
+    "batch_size": 4,
+    "train_datasets": [
+        "MS2"
+    ],
+    "val_datasets": "MS2",
+    "pseudo_label": false,
+    "lr": 0.001,
+    "num_steps": 250000,
+    "image_size": [
+        256,
+        640
+    ],
+    "num_workers": 8,
+    "wdecay": 1e-05,
+    "validation_frequency": 3000,
+    "recordVisual_fre": 1000,
+    "n_downsample": 3,
+    "occlusion_aug_prob": false,
+    "img_gamma": null,
+    "saturation_range": null,
+    "do_flip": false,
+    "spatial_scale": [
+        0,
+        0
+    ],
+    "noyjitter": false,
+    "local_rank": 0
+}
